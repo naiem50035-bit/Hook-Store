@@ -1,0 +1,6 @@
+{
+  "name": "HOOK",
+  "description": "Contemporary white and brown tailored clothing storefront by HOOK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
